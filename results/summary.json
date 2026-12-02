@@ -1,0 +1,734 @@
+{
+  "audit": {
+    "source_rows": 306756,
+    "bad_open": 0,
+    "outside_year": 0,
+    "invalid_outcome": 0,
+    "scored_rows": 306756
+  },
+  "opening_days": 366,
+  "overall": {
+    "requests": 306756,
+    "closed_7d": 214618,
+    "past_7d": 92138,
+    "closed_30d": 237009
+  },
+  "months": [
+    {
+      "label": "2024-01",
+      "requests": 23409,
+      "closed_7d": 15995,
+      "past_7d": 7414,
+      "closed_30d": 19577
+    },
+    {
+      "label": "2024-02",
+      "requests": 21265,
+      "closed_7d": 16128,
+      "past_7d": 5137,
+      "closed_30d": 17742
+    },
+    {
+      "label": "2024-03",
+      "requests": 25135,
+      "closed_7d": 19507,
+      "past_7d": 5628,
+      "closed_30d": 20879
+    },
+    {
+      "label": "2024-04",
+      "requests": 26516,
+      "closed_7d": 20172,
+      "past_7d": 6344,
+      "closed_30d": 21923
+    },
+    {
+      "label": "2024-05",
+      "requests": 27273,
+      "closed_7d": 20751,
+      "past_7d": 6522,
+      "closed_30d": 22319
+    },
+    {
+      "label": "2024-06",
+      "requests": 27774,
+      "closed_7d": 18262,
+      "past_7d": 9512,
+      "closed_30d": 19876
+    },
+    {
+      "label": "2024-07",
+      "requests": 28354,
+      "closed_7d": 18027,
+      "past_7d": 10327,
+      "closed_30d": 19824
+    },
+    {
+      "label": "2024-08",
+      "requests": 30713,
+      "closed_7d": 21401,
+      "past_7d": 9312,
+      "closed_30d": 23809
+    },
+    {
+      "label": "2024-09",
+      "requests": 29852,
+      "closed_7d": 21321,
+      "past_7d": 8531,
+      "closed_30d": 23676
+    },
+    {
+      "label": "2024-10",
+      "requests": 24767,
+      "closed_7d": 16133,
+      "past_7d": 8634,
+      "closed_30d": 17935
+    },
+    {
+      "label": "2024-11",
+      "requests": 21104,
+      "closed_7d": 12873,
+      "past_7d": 8231,
+      "closed_30d": 14104
+    },
+    {
+      "label": "2024-12",
+      "requests": 20594,
+      "closed_7d": 14048,
+      "past_7d": 6546,
+      "closed_30d": 15345
+    }
+  ],
+  "types": [
+    {
+      "label": "Parking Enforcement",
+      "requests": 63112,
+      "closed_7d": 43495,
+      "past_7d": 19617,
+      "closed_30d": 47951
+    },
+    {
+      "label": "Schedule a Bulk Item Pickup",
+      "requests": 11829,
+      "closed_7d": 1011,
+      "past_7d": 10818,
+      "closed_30d": 1058
+    },
+    {
+      "label": "Schedule a Bulk Item Pickup SS",
+      "requests": 7409,
+      "closed_7d": 115,
+      "past_7d": 7294,
+      "closed_30d": 134
+    },
+    {
+      "label": "Tree Maintenance Requests",
+      "requests": 8618,
+      "closed_7d": 4029,
+      "past_7d": 4589,
+      "closed_30d": 5088
+    },
+    {
+      "label": "Sidewalk Repair (Make Safe)",
+      "requests": 5664,
+      "closed_7d": 1417,
+      "past_7d": 4247,
+      "closed_30d": 1609
+    },
+    {
+      "label": "Request for Pothole Repair",
+      "requests": 10620,
+      "closed_7d": 6401,
+      "past_7d": 4219,
+      "closed_30d": 7043
+    },
+    {
+      "label": "Abandoned Vehicles",
+      "requests": 4837,
+      "closed_7d": 724,
+      "past_7d": 4113,
+      "closed_30d": 1739
+    },
+    {
+      "label": "Recycling Cart Return",
+      "requests": 4140,
+      "closed_7d": 390,
+      "past_7d": 3750,
+      "closed_30d": 3966
+    },
+    {
+      "label": "Request for Recycling Cart",
+      "requests": 4079,
+      "closed_7d": 996,
+      "past_7d": 3083,
+      "closed_30d": 4029
+    },
+    {
+      "label": "Sign Repair",
+      "requests": 5355,
+      "closed_7d": 2623,
+      "past_7d": 2732,
+      "closed_30d": 3915
+    },
+    {
+      "label": "Street Light Outages",
+      "requests": 4182,
+      "closed_7d": 1770,
+      "past_7d": 2412,
+      "closed_30d": 2239
+    },
+    {
+      "label": "New Tree Requests",
+      "requests": 2595,
+      "closed_7d": 523,
+      "past_7d": 2072,
+      "closed_30d": 667
+    },
+    {
+      "label": "Unsatisfactory Living Conditions",
+      "requests": 2390,
+      "closed_7d": 698,
+      "past_7d": 1692,
+      "closed_30d": 1121
+    },
+    {
+      "label": "Graffiti Removal",
+      "requests": 2501,
+      "closed_7d": 810,
+      "past_7d": 1691,
+      "closed_30d": 1334
+    },
+    {
+      "label": "Requests for Street Cleaning",
+      "requests": 22507,
+      "closed_7d": 21036,
+      "past_7d": 1471,
+      "closed_30d": 21224
+    },
+    {
+      "label": "Traffic Signal Inspection",
+      "requests": 4381,
+      "closed_7d": 3374,
+      "past_7d": 1007,
+      "closed_30d": 3554
+    },
+    {
+      "label": "Mattress_Pickup",
+      "requests": 8534,
+      "closed_7d": 7671,
+      "past_7d": 863,
+      "closed_30d": 8534
+    },
+    {
+      "label": "Equipment Repair",
+      "requests": 2891,
+      "closed_7d": 2033,
+      "past_7d": 858,
+      "closed_30d": 2357
+    },
+    {
+      "label": "Ground Maintenance",
+      "requests": 3845,
+      "closed_7d": 3069,
+      "past_7d": 776,
+      "closed_30d": 3302
+    },
+    {
+      "label": "PWD Graffiti",
+      "requests": 1302,
+      "closed_7d": 639,
+      "past_7d": 663,
+      "closed_30d": 865
+    },
+    {
+      "label": "New Sign  Crosswalk or Pavement Marking",
+      "requests": 1008,
+      "closed_7d": 355,
+      "past_7d": 653,
+      "closed_30d": 488
+    },
+    {
+      "label": "Loud Parties/Music/People",
+      "requests": 678,
+      "closed_7d": 101,
+      "past_7d": 577,
+      "closed_30d": 103
+    },
+    {
+      "label": "Transportation General Request",
+      "requests": 645,
+      "closed_7d": 87,
+      "past_7d": 558,
+      "closed_30d": 108
+    },
+    {
+      "label": "Contractors Complaint",
+      "requests": 940,
+      "closed_7d": 393,
+      "past_7d": 547,
+      "closed_30d": 566
+    },
+    {
+      "label": "Pest Infestation - Residential",
+      "requests": 1980,
+      "closed_7d": 1447,
+      "past_7d": 533,
+      "closed_30d": 1681
+    },
+    {
+      "label": "Abandoned Bicycle",
+      "requests": 927,
+      "closed_7d": 448,
+      "past_7d": 479,
+      "closed_30d": 567
+    },
+    {
+      "label": "General Comments For a Program or Policy",
+      "requests": 884,
+      "closed_7d": 406,
+      "past_7d": 478,
+      "closed_30d": 429
+    },
+    {
+      "label": "Maintenance Complaint - Residential",
+      "requests": 647,
+      "closed_7d": 177,
+      "past_7d": 470,
+      "closed_30d": 304
+    },
+    {
+      "label": "Work w/out Permit",
+      "requests": 948,
+      "closed_7d": 483,
+      "past_7d": 465,
+      "closed_30d": 659
+    },
+    {
+      "label": "Pick up Dead Animal",
+      "requests": 8408,
+      "closed_7d": 7958,
+      "past_7d": 450,
+      "closed_30d": 8006
+    },
+    {
+      "label": "Catchbasin",
+      "requests": 588,
+      "closed_7d": 139,
+      "past_7d": 449,
+      "closed_30d": 261
+    },
+    {
+      "label": "Requests for Traffic Signal Studies or Reviews",
+      "requests": 724,
+      "closed_7d": 278,
+      "past_7d": 446,
+      "closed_30d": 392
+    },
+    {
+      "label": "Animal Generic Request",
+      "requests": 3498,
+      "closed_7d": 3067,
+      "past_7d": 431,
+      "closed_30d": 3186
+    },
+    {
+      "label": "Contractor Complaints",
+      "requests": 1337,
+      "closed_7d": 965,
+      "past_7d": 372,
+      "closed_30d": 1040
+    },
+    {
+      "label": "Roadway Repair",
+      "requests": 469,
+      "closed_7d": 138,
+      "past_7d": 331,
+      "closed_30d": 147
+    },
+    {
+      "label": "Unsafe Dangerous Conditions",
+      "requests": 478,
+      "closed_7d": 168,
+      "past_7d": 310,
+      "closed_30d": 278
+    },
+    {
+      "label": "Building Inspection Request",
+      "requests": 574,
+      "closed_7d": 269,
+      "past_7d": 305,
+      "closed_30d": 364
+    },
+    {
+      "label": "Parks Lighting/Electrical Issues",
+      "requests": 509,
+      "closed_7d": 239,
+      "past_7d": 270,
+      "closed_30d": 282
+    },
+    {
+      "label": "Heat - Excessive  Insufficient",
+      "requests": 749,
+      "closed_7d": 483,
+      "past_7d": 266,
+      "closed_30d": 554
+    },
+    {
+      "label": "Electrical",
+      "requests": 480,
+      "closed_7d": 218,
+      "past_7d": 262,
+      "closed_30d": 322
+    },
+    {
+      "label": "General Lighting Request",
+      "requests": 812,
+      "closed_7d": 551,
+      "past_7d": 261,
+      "closed_30d": 602
+    },
+    {
+      "label": "Mice Infestation - Residential",
+      "requests": 345,
+      "closed_7d": 91,
+      "past_7d": 254,
+      "closed_30d": 161
+    },
+    {
+      "label": "Working Beyond Hours",
+      "requests": 595,
+      "closed_7d": 355,
+      "past_7d": 240,
+      "closed_30d": 461
+    },
+    {
+      "label": "Chronic Dampness/Mold",
+      "requests": 290,
+      "closed_7d": 51,
+      "past_7d": 239,
+      "closed_30d": 116
+    },
+    {
+      "label": "Short Term Rental",
+      "requests": 311,
+      "closed_7d": 115,
+      "past_7d": 196,
+      "closed_30d": 182
+    },
+    {
+      "label": "Utility Casting Repair",
+      "requests": 240,
+      "closed_7d": 53,
+      "past_7d": 187,
+      "closed_30d": 129
+    },
+    {
+      "label": "Protection of Adjoining Property",
+      "requests": 262,
+      "closed_7d": 78,
+      "past_7d": 184,
+      "closed_30d": 122
+    },
+    {
+      "label": "BWSC General Request",
+      "requests": 363,
+      "closed_7d": 183,
+      "past_7d": 180,
+      "closed_30d": 262
+    },
+    {
+      "label": "Sidewalk Cover / Manhole",
+      "requests": 271,
+      "closed_7d": 102,
+      "past_7d": 169,
+      "closed_30d": 169
+    },
+    {
+      "label": "Public Works General Request",
+      "requests": 691,
+      "closed_7d": 524,
+      "past_7d": 167,
+      "closed_30d": 554
+    },
+    {
+      "label": "Missing Sign",
+      "requests": 297,
+      "closed_7d": 151,
+      "past_7d": 146,
+      "closed_30d": 234
+    },
+    {
+      "label": "Park Improvement Requests",
+      "requests": 240,
+      "closed_7d": 98,
+      "past_7d": 142,
+      "closed_30d": 138
+    },
+    {
+      "label": "Rodent Activity",
+      "requests": 5013,
+      "closed_7d": 4871,
+      "past_7d": 142,
+      "closed_30d": 4950
+    },
+    {
+      "label": "Fire Hydrant",
+      "requests": 266,
+      "closed_7d": 140,
+      "past_7d": 126,
+      "closed_30d": 233
+    },
+    {
+      "label": "Empty Litter Basket",
+      "requests": 2544,
+      "closed_7d": 2431,
+      "past_7d": 113,
+      "closed_30d": 2448
+    },
+    {
+      "label": "Maintenance - Homeowner",
+      "requests": 171,
+      "closed_7d": 58,
+      "past_7d": 113,
+      "closed_30d": 87
+    },
+    {
+      "label": "Traffic Signal Repair",
+      "requests": 293,
+      "closed_7d": 183,
+      "past_7d": 110,
+      "closed_30d": 214
+    },
+    {
+      "label": "Unsatisfactory Utilities - Electrical  Plumbing",
+      "requests": 200,
+      "closed_7d": 90,
+      "past_7d": 110,
+      "closed_30d": 115
+    },
+    {
+      "label": "General Traffic Engineering Request",
+      "requests": 164,
+      "closed_7d": 57,
+      "past_7d": 107,
+      "closed_30d": 82
+    },
+    {
+      "label": "Pavement Marking Inspection",
+      "requests": 137,
+      "closed_7d": 31,
+      "past_7d": 106,
+      "closed_30d": 40
+    },
+    {
+      "label": "CE Collection",
+      "requests": 18131,
+      "closed_7d": 18026,
+      "past_7d": 105,
+      "closed_30d": 18043
+    },
+    {
+      "label": "Improper Storage of Trash (Barrels)",
+      "requests": 20460,
+      "closed_7d": 20367,
+      "past_7d": 93,
+      "closed_30d": 20379
+    },
+    {
+      "label": "Poor Conditions of Property",
+      "requests": 8776,
+      "closed_7d": 8686,
+      "past_7d": 90,
+      "closed_30d": 8707
+    },
+    {
+      "label": "Illegal Occupancy",
+      "requests": 117,
+      "closed_7d": 35,
+      "past_7d": 82,
+      "closed_30d": 49
+    },
+    {
+      "label": "Illegal Rooming House",
+      "requests": 102,
+      "closed_7d": 22,
+      "past_7d": 80,
+      "closed_30d": 39
+    },
+    {
+      "label": "Exceeding Terms of Permit",
+      "requests": 117,
+      "closed_7d": 42,
+      "past_7d": 75,
+      "closed_30d": 68
+    },
+    {
+      "label": "General Comments For An Employee",
+      "requests": 255,
+      "closed_7d": 196,
+      "past_7d": 59,
+      "closed_30d": 199
+    },
+    {
+      "label": "Parks General Request",
+      "requests": 180,
+      "closed_7d": 131,
+      "past_7d": 49,
+      "closed_30d": 145
+    },
+    {
+      "label": "Street Light Knock Downs",
+      "requests": 445,
+      "closed_7d": 399,
+      "past_7d": 46,
+      "closed_30d": 409
+    },
+    {
+      "label": "Unsanitary Conditions - Establishment",
+      "requests": 573,
+      "closed_7d": 531,
+      "past_7d": 42,
+      "closed_30d": 564
+    },
+    {
+      "label": "Request for Snow Plowing",
+      "requests": 867,
+      "closed_7d": 828,
+      "past_7d": 39,
+      "closed_30d": 852
+    },
+    {
+      "label": "Parking on Front/Back Yards (Illegal Parking)",
+      "requests": 207,
+      "closed_7d": 171,
+      "past_7d": 36,
+      "closed_30d": 177
+    },
+    {
+      "label": "Major System Failure",
+      "requests": 281,
+      "closed_7d": 246,
+      "past_7d": 35,
+      "closed_30d": 270
+    },
+    {
+      "label": "Work Hours-Loud Noise Complaints",
+      "requests": 166,
+      "closed_7d": 134,
+      "past_7d": 32,
+      "closed_30d": 143
+    },
+    {
+      "label": "Unshoveled Sidewalk",
+      "requests": 3801,
+      "closed_7d": 3781,
+      "past_7d": 20,
+      "closed_30d": 3784
+    },
+    {
+      "label": "Food Alert - Confirmed",
+      "requests": 236,
+      "closed_7d": 219,
+      "past_7d": 17,
+      "closed_30d": 234
+    },
+    {
+      "label": "Unsanitary Conditions - Food",
+      "requests": 222,
+      "closed_7d": 207,
+      "past_7d": 15,
+      "closed_30d": 219
+    },
+    {
+      "label": "Illegal Dumping",
+      "requests": 3007,
+      "closed_7d": 2993,
+      "past_7d": 14,
+      "closed_30d": 2994
+    },
+    {
+      "label": "Illegal Auto Body Shop",
+      "requests": 185,
+      "closed_7d": 172,
+      "past_7d": 13,
+      "closed_30d": 175
+    },
+    {
+      "label": "Needle Pickup",
+      "requests": 10736,
+      "closed_7d": 10723,
+      "past_7d": 13,
+      "closed_30d": 10724
+    },
+    {
+      "label": "Student Move-in Issues",
+      "requests": 144,
+      "closed_7d": 131,
+      "past_7d": 13,
+      "closed_30d": 135
+    },
+    {
+      "label": "Tree Emergencies",
+      "requests": 737,
+      "closed_7d": 724,
+      "past_7d": 13,
+      "closed_30d": 728
+    },
+    {
+      "label": "Illegal Posting of Signs",
+      "requests": 124,
+      "closed_7d": 112,
+      "past_7d": 12,
+      "closed_30d": 113
+    },
+    {
+      "label": "Illegal Vending",
+      "requests": 225,
+      "closed_7d": 213,
+      "past_7d": 12,
+      "closed_30d": 215
+    },
+    {
+      "label": "Space Savers",
+      "requests": 161,
+      "closed_7d": 151,
+      "past_7d": 10,
+      "closed_30d": 153
+    },
+    {
+      "label": "Food Alert - Unconfirmed",
+      "requests": 136,
+      "closed_7d": 127,
+      "past_7d": 9,
+      "closed_30d": 136
+    },
+    {
+      "label": "Construction Debris",
+      "requests": 192,
+      "closed_7d": 184,
+      "past_7d": 8,
+      "closed_30d": 187
+    },
+    {
+      "label": "Request for Litter Basket Installation",
+      "requests": 105,
+      "closed_7d": 98,
+      "past_7d": 7,
+      "closed_30d": 103
+    },
+    {
+      "label": "Missed Trash/Recycling/Yard Waste/Bulk Item",
+      "requests": 10593,
+      "closed_7d": 10591,
+      "past_7d": 2,
+      "closed_30d": 10591
+    },
+    {
+      "label": "Sticker Request",
+      "requests": 2434,
+      "closed_7d": 2434,
+      "past_7d": 0,
+      "closed_30d": 2434
+    }
+  ]
+}
